@@ -1,14 +1,12 @@
 ---
 title: "Marketplace Intel — Wider roundup"
 date: 2026-12-09
-tags: ["amazon", "commission-model", "marketplace", "b2b", "ai"]
+tags: ["amazon", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- No new dated developments surfaced this window in the DoorDash–Instacart antitrust review (DOJ confirmed as lead agency, second request still only "expected" rather than filed, per the most recent reporting), the FTC v Amazon ad-auction pricing suit, the FTC's separate Amazon monopolisation case, the EU DMA Meta/Facebook Marketplace gatekeeper case, the EU's proposed Digital Fairness Act, France's fast-fashion levy, or Texas's proposed repeal of its marketplace-fee tax — those all remain as previously recorded.
+- Texas's proposed repeal of the marketplace-fee "data processing" tax (Rule 3.330) remains unadopted: its public-comment period closed 15 November, and a mid-November KPMG tax update still describes it as "in the public comment period," with no Texas Register adoption notice published as this digest was compiled — sellers must keep paying the existing tax for now.
 
-- eBay and Whatnot's previously-flagged 0% commission Black Friday weekend promotions (covered in the last digest) ran as planned 27–30 November; no platform has yet published actual seller uptake or GMV results from the promotion as this digest was compiled.
+- No new dated developments surfaced this window in the DoorDash–Instacart antitrust review (still unconfirmed whether the DOJ or FTC leads), the FTC v Amazon ad-auction pricing suit, the FTC's separate Amazon monopolisation case, the EU DMA Meta/Facebook Marketplace gatekeeper case, the EU's proposed Digital Fairness Act, France's fast-fashion levy, or the Qoo10 data breach — those all remain as previously recorded.
 
-- TikTok Shop's three-week Black Friday/Cyber Monday campaign (11–30 November) concluded this window; no final US sales figures had been published by TikTok Shop as this digest was compiled, though the platform's livestream format continued to draw coverage as a growth area within the broader Cyber Week livestream-shopping surge.
-
-- Genuinely new, dated UK wholesale/B2B marketplace competitor news was thin again this window — nothing dated from Bestway, Nisa, Musgrave or Costco UK turned up in the 28 November–1 December window, so this stays short by design rather than padded.
+- Genuinely new, dated UK wholesale/B2B marketplace competitor news was thin again this window — nothing dated from Bestway, Nisa, Musgrave or Costco UK turned up in the 25–27 November window, so this stays short by design rather than padded.
