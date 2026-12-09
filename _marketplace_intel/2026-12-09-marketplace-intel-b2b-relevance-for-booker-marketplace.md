@@ -1,14 +1,12 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-09
-tags: ["mirakl", "amazon", "commission-model", "marketplace", "b2b", "ai"]
+tags: ["marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- Mirakl's own Cyber Week numbers are the one to actually use, not just log: GMV on Mirakl-powered marketplaces (and on Mirakl Connect specifically, up 50%) grew far faster than the wider market for a second year running, and Mirakl Ads grew ad spend 172% at an 11x return — concrete, platform-level evidence that both the commission and advertising sides of the model Booker Marketplace is building on this same platform are compounding, not plateauing.
+- The agentic-commerce data is the most directly actionable item this week, not just another data point to log: with a third of retailers already running live AI shopper agents and seeing measurably better conversion and spend-per-order from shoppers who use them, the question of Booker Marketplace's own catalogue and ordering-flow readiness for an agent — whether a buyer's own procurement agent or one Booker builds — has moved from a future consideration to something with a quantifiable upside already being captured by early movers.
 
-- OpenAI's Dots launching with Tesco, M&S, John Lewis and JD Sports as named UK partners puts agentic price-comparison and basket-building directly in front of the same UK retail customer base Booker Marketplace serves. Worth asking, concretely, whether Booker's own supplier catalogue and pricing data are structured cleanly enough to be read accurately by an agent like Dots, should a buyer — or a buyer's own procurement tool — start comparing prices across Booker's suppliers the way Dots now does across UK retailers.
+- Mobile's 56.7% share of Black Friday ecommerce sales, and its faster growth rate than desktop, is worth checking against how Booker's own independent-retailer buyers actually place orders — if mobile ordering is underbuilt or an afterthought in Booker's own buying flow, this is the kind of gap that compounds every peak season.
 
-- The FTC v. Amazon case's core allegation — that penalising sellers for pricing lower off-marketplace inflated prices by billions of dollars — is worth revisiting if Booker Marketplace ever has, or considers, a comparable rule for its own suppliers; it's now backed by a specific, contested dollar estimate and heading to trial in under four months, a reminder that this kind of rule draws serious regulatory scrutiny once a marketplace reaches real scale.
-
-- Etsy's continuing seller exodus over AI-training terms, even after a rewrite meant to settle it, reinforces a lesson this digest keeps banking: a partial fix, however well-intentioned, hasn't stopped real suppliers — some with a decade or more of history on the platform — from leaving during the platform's busiest trading weeks. Worth continuing to treat Booker's own eventual supplier-facing AI-data policy as something to get right the first time, not something to patch under pressure.
+- Mastercard's finding that in-store Black Friday spending had its strongest year since 2022, even as online broke every record in parallel, is a useful reassurance rather than a warning: Booker's own channel — wholesale supply into retailers who largely sell in person — sits in a part of the retail economy that's proving resilient alongside, not displaced by, marketplace and online growth.
