@@ -1,12 +1,14 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-09
-tags: ["mirakl", "commission-model", "marketplace", "b2b", "ai"]
+tags: ["amazon", "commission-model", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- The Mirakl leadership change is the one to raise internally rather than just note: a core infrastructure vendor splitting its top team between a product/tech-focused CEO and a commercial/operational co-CEO is worth a direct conversation about roadmap continuity and support, rather than being left to surface through press coverage a fortnight late, as happened here.
+- Etsy's four-week reversal on its AI-training terms, complete with a direct CEO apology, is the clearest governance lesson this digest has carried on the subject: publishing broad, unexplained AI-data-use rights without a clear opt-out invites exactly the kind of seller backlash that forces an embarrassing, fast rewrite. Worth treating Booker's own eventual supplier-data-and-AI policy as something to get right — with a clear, specific, well-communicated scope — before publishing, not after a reaction forces changes.
 
-- eBay's privacy policy rewrite is another entry in a now-familiar list — Etsy, Depop, Meta, and eBay itself twice — of marketplaces expanding AI-data rights while narrowing notice obligations to users. Worth continuing to treat Booker's own eventual supplier/buyer AI-data policy as something to get right before publishing, with real scope and real notice commitments, rather than reacting to a seller backlash afterwards.
+- Depop's outright ban on AI buy-for-me agents, set against Walmart's consent-and-spend-cap Agent Gateway model, crystallises a real strategic fork this digest has flagged building for months: block AI agents outright, or build a governed path for them (identity, consent, spend limits, revocable access). Worth deciding deliberately which model fits Booker Marketplace's own buyer base — sole traders and small retailers are exactly the segment most likely to start using AI procurement assistants — rather than defaulting to one position by inertia.
 
-- The eBay/Whatnot Black Friday commission war is a transferable, time-bound idea: cutting take-rate specifically around the highest-value trading moments of the year is a direct, visible way to win seller loyalty and inventory when competition for it is fiercest — worth considering whether a similarly time-boxed commission discount around Booker's own peak trading periods could help retain supplier volume against competitor pulls.
+- Amazon Business's Prime Business Rewards is the most directly transferable idea this week: a simple points-back loyalty layer, stacked with bonus triggers tied to recurring-order and procurement-policy features, aimed at the same owner-operator small-business buyer segment Booker Marketplace serves. Worth asking whether a comparable loyalty or stacked-offer mechanic could help retain Booker's own smaller independent buyers against exactly this kind of Amazon Business push.
+
+- The DoorDash–Instacart deal's drifting, still-unconfirmed antitrust review (DOJ or FTC, nobody will yet say) is a reminder that marketplace-on-marketplace consolidation keeps drawing sustained regulatory attention even well after a deal is announced — relevant background as commission-model platforms of all sizes continue to consolidate.
