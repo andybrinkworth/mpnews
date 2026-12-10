@@ -1,12 +1,12 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-10
-tags: ["marketplace", "b2b", "ai"]
+tags: ["mirakl", "commission-model", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- The agentic-commerce data is the most directly actionable item this week, not just another data point to log: with a third of retailers already running live AI shopper agents and seeing measurably better conversion and spend-per-order from shoppers who use them, the question of Booker Marketplace's own catalogue and ordering-flow readiness for an agent — whether a buyer's own procurement agent or one Booker builds — has moved from a future consideration to something with a quantifiable upside already being captured by early movers.
+- The Mirakl leadership change is the one to raise internally rather than just note: a core infrastructure vendor splitting its top team between a product/tech-focused CEO and a commercial/operational co-CEO is worth a direct conversation about roadmap continuity and support, rather than being left to surface through press coverage a fortnight late, as happened here.
 
-- Mobile's 56.7% share of Black Friday ecommerce sales, and its faster growth rate than desktop, is worth checking against how Booker's own independent-retailer buyers actually place orders — if mobile ordering is underbuilt or an afterthought in Booker's own buying flow, this is the kind of gap that compounds every peak season.
+- eBay's privacy policy rewrite is another entry in a now-familiar list — Etsy, Depop, Meta, and eBay itself twice — of marketplaces expanding AI-data rights while narrowing notice obligations to users. Worth continuing to treat Booker's own eventual supplier/buyer AI-data policy as something to get right before publishing, with real scope and real notice commitments, rather than reacting to a seller backlash afterwards.
 
-- Mastercard's finding that in-store Black Friday spending had its strongest year since 2022, even as online broke every record in parallel, is a useful reassurance rather than a warning: Booker's own channel — wholesale supply into retailers who largely sell in person — sits in a part of the retail economy that's proving resilient alongside, not displaced by, marketplace and online growth.
+- The eBay/Whatnot Black Friday commission war is a transferable, time-bound idea: cutting take-rate specifically around the highest-value trading moments of the year is a direct, visible way to win seller loyalty and inventory when competition for it is fiercest — worth considering whether a similarly time-boxed commission discount around Booker's own peak trading periods could help retain supplier volume against competitor pulls.
