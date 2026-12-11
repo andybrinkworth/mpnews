@@ -21,9 +21,9 @@ Issues: B&Q's UK like-for-like sales fell 1.0% in the quarter (core +0.3%, big-t
 
 Links to find out more:
 
-- Kingfisher upgrades profit guidance after solid Q3 trading — Directors Talk Interviews: https://www.directorstalkinterviews.com/kingfisher-upgrades-profit-guidance-after-solid-q3-trading/4121270308
+- Kingfisher upgrades profit guidance after solid Q3 trading — Directors Talk Interviews: [https://www.directorstalkinterviews.com/kingfisher-upgrades-profit-guidance-after-solid-q3-trading/4121270308](https://www.directorstalkinterviews.com/kingfisher-upgrades-profit-guidance-after-solid-q3-trading/4121270308)
 
-- Kingfisher: Screwfix gains contribute to solid Q3 performance — Insight DIY: https://www.insightdiy.co.uk/news/kingfisher-screwfix-gains-contribute-to-solid-q3-performance/17062.htm
+- Kingfisher: Screwfix gains contribute to solid Q3 performance — Insight DIY: [https://www.insightdiy.co.uk/news/kingfisher-screwfix-gains-contribute-to-solid-q3-performance/17062.htm](https://www.insightdiy.co.uk/news/kingfisher-screwfix-gains-contribute-to-solid-q3-performance/17062.htm)
 
 ### Next plc
 
@@ -117,7 +117,7 @@ Issues: None found.
 
 Links to find out more:
 
-- JJ Foodservice marks Nottingham depot launch with deals and giveaways — The Grocer: https://www.thegrocer.co.uk/news/jj-foodservice-marks-nottingham-depot-launch-with-deals-and-giveaways/725567.article
+- JJ Foodservice marks Nottingham depot launch with deals and giveaways — The Grocer: [https://www.thegrocer.co.uk/news/jj-foodservice-marks-nottingham-depot-launch-with-deals-and-giveaways/725567.article](https://www.thegrocer.co.uk/news/jj-foodservice-marks-nottingham-depot-launch-with-deals-and-giveaways/725567.article)
 
 ### Reynolds
 
