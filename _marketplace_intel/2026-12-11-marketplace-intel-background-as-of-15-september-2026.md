@@ -1,7 +1,7 @@
 ---
 title: "Marketplace Intel — Background (as of 15 September 2026)"
 date: 2026-12-11
-tags: ["mirakl", "amazon", "commission-model", "marketplace", "dropship", "b2b", "ai", "kingfisher"]
+tags: ["mirakl", "amazon", "commission-model", "marketplace", "dropship", "b2b", "ai"]
 link: ""
 ---
 
@@ -15,13 +15,13 @@ link: ""
 
 - **Amazon Pan-EU FBA now requires an active Netherlands offer (from 3 Sept; Belgium follows Feb 2027).** Why it matters: Amazon is quietly forcing full EU marketplace coverage as the price of Pan-EU fulfilment — a lever other marketplaces could copy to force geographic completeness.
 
-- **France's anti-fast-fashion levy took effect (1 Sept).** Per-item fees on ultra-fast-fashion, rising toward ~€20 by 2030. Why it matters: first live example of a national government taxing a marketplace business model directly (Shein/Temu-style) rather than just goods — a template other EU states may copy.
+- **France's anti-fast-fashion levy took effect (1 Sept).** Per-item fees on ultra-fast-fashion, rising toward \~€20 by 2030. Why it matters: first live example of a national government taxing a marketplace business model directly (Shein/Temu-style) rather than just goods — a template other EU states may copy.
 
 - **TikTok Shop reshuffled Seller Center navigation (7 Sept) and tightened packaging/shipping rules (3 Sept).** Why it matters: routine but signals TikTok Shop is maturing its seller operations toward Amazon-grade rigour as it scales.
 
 - **Amazon expanded Price History from 90 to 365 days.** Gives shoppers a full year of price context. Why it matters: response to "fake discount" scrutiny — pricing transparency is becoming table stakes, not a differentiator.
 
-- **Google's August 2026 spam update finished rolling out (21 Aug)**, and Google Shopping is ramping AI placements for Q4 — sellers advised to add Q&A content, spec sheets and variant-popularity signals. Why it matters: product-data quality is now an AI-discoverability requirement, not just an SEO nicety — directly relevant to any marketplace's product-data strategy.
+- **Google's August 2026 spam update finished rolling out (21 Aug)**, and Google Shopping is ramping AI placements for Q4 — sellers advised to add Q\&A content, spec sheets and variant-popularity signals. Why it matters: product-data quality is now an AI-discoverability requirement, not just an SEO nicety — directly relevant to any marketplace's product-data strategy.
 
 - **eMarketer's holiday forecast: 2.6% overall retail growth, 6.6% e-commerce growth for the 2026 season.** Why it matters: e-commerce (and marketplace) growth is again outpacing total retail by a wide margin — the channel shift keeps compounding.
 
@@ -41,7 +41,7 @@ link: ""
 
 - **France's fast-fashion levy (1 Sept) is being watched as a precedent** by other EU regulators. Why it matters: could presage similar levies elsewhere in Europe aimed at low-cost cross-border marketplace sellers.
 
-- **F&F Ventures launched a $10m e-commerce fund with SHOPLINE**, backing pre-seed–Series A consumer brands with platform infrastructure access. Why it matters: platform vendors are increasingly investing directly in the brands that sell on them — blurring the line between infrastructure provider and equity investor.
+- **F\&F Ventures launched a $10m e-commerce fund with SHOPLINE**, backing pre-seed–Series A consumer brands with platform infrastructure access. Why it matters: platform vendors are increasingly investing directly in the brands that sell on them — blurring the line between infrastructure provider and equity investor.
 
 ### Last 12 months — September 2025 to September 2026
 
@@ -49,7 +49,7 @@ link: ""
 
 1. **The US ended the global de minimis exemption (effective 29 Aug 2025), and its effects have dominated cross-border marketplace economics through 2026.** Temu, Shein and AliExpress have had to restructure pricing, fulfilment and seller models around duties that previously didn't apply. Why it matters: this is the single biggest structural shock to low-cost marketplace models in years — it changed the economics of ultra-cheap cross-border selling globally, not just in the US.
 
-1. **Mirakl reported full-year profitability for FY2025** (ARR $218m, +23%; GMV ~$15bn, +31%), with its Mirakl Connect and Mirakl Ads products both scaling fast, and ~20% of R&D now going to AI/agentic tooling. Why it matters: direct read on the health of the commission-marketplace software category — the platform Booker Marketplace is built on is growing and investing heavily in AI, not standing still.
+1. **Mirakl reported full-year profitability for FY2025** (ARR $218m, +23%; GMV \~$15bn, +31%), with its Mirakl Connect and Mirakl Ads products both scaling fast, and \~20% of R\&D now going to AI/agentic tooling. Why it matters: direct read on the health of the commission-marketplace software category — the platform Booker Marketplace is built on is growing and investing heavily in AI, not standing still.
 
 1. **Agentic commerce arrived as infrastructure, not hype** — OpenAI/Stripe's Agentic Commerce Protocol, ChatGPT Instant Checkout, Shopify's WebMCP, and Google's push into AI shopping placements all launched or scaled within the year. Why it matters: a new discovery-and-checkout layer is forming above traditional marketplaces — every platform now needs an answer for "how does an AI agent buy from us."
 
@@ -57,7 +57,7 @@ link: ""
 
 1. **Walmart Marketplace crossed 200,000 active sellers with sales up 17% YoY**, while rolling out fee cuts and AI seller tools. Why it matters: Walmart is now a credible #2 commission marketplace at real scale, not just an Amazon alternative in name.
 
-1. **UK retailers kept proving the "retailer becomes marketplace/platform" model**: B&Q's marketplace reached ~45% of its e-commerce sales and 2,000+ third-party sellers, adding marketplace click & collect as a "UK first"; Next's Total Platform keeps extending Next's infrastructure to other retailers as a service. Why it matters: closest domestic precedent for Booker's own commission-model build — proof that UK retailers can scale third-party marketplace revenue to a large share of digital sales.
+1. **UK retailers kept proving the "retailer becomes marketplace/platform" model**: B\&Q's marketplace reached \~45% of its e-commerce sales and 2,000+ third-party sellers, adding marketplace click & collect as a "UK first"; Next's Total Platform keeps extending Next's infrastructure to other retailers as a service. Why it matters: closest domestic precedent for Booker's own commission-model build — proof that UK retailers can scale third-party marketplace revenue to a large share of digital sales.
 
 1. **Faire's very public "we grew too fast and nearly broke the company" reset became a cautionary case study for B2B wholesale marketplaces.** Why it matters: directly relevant to Booker's dropship/marketplace build — a reminder that wholesale marketplace growth without operational discipline (fulfilment, credit, supplier onboarding) can outrun the business.
 
