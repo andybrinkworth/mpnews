@@ -1,14 +1,12 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-11
-tags: ["amazon", "commission-model", "marketplace", "b2b", "ai"]
+tags: ["commission-model", "marketplace", "b2b", "ma", "ai"]
 link: ""
 ---
 
-- Etsy's four-week reversal on its AI-training terms, complete with a direct CEO apology, is the clearest governance lesson this digest has carried on the subject: publishing broad, unexplained AI-data-use rights without a clear opt-out invites exactly the kind of seller backlash that forces an embarrassing, fast rewrite. Worth treating Booker's own eventual supplier-data-and-AI policy as something to get right — with a clear, specific, well-communicated scope — before publishing, not after a reaction forces changes.
+- Walmart's three-straight-quarter run of marketplace growth above 45%, paired with narrowing e-commerce losses and strong advertising/membership monetisation, is a concrete benchmark worth returning to: it shows a commission-style marketplace model scaling profitably over a sustained period, not just in a single strong quarter. Worth checking how Booker's own marketplace revenue mix — commission versus any advertising, membership or data-service layers — compares to that combination as a target shape, not just a GMV number.
 
-- Depop's outright ban on AI buy-for-me agents, set against Walmart's consent-and-spend-cap Agent Gateway model, crystallises a real strategic fork this digest has flagged building for months: block AI agents outright, or build a governed path for them (identity, consent, spend limits, revocable access). Worth deciding deliberately which model fits Booker Marketplace's own buyer base — sole traders and small retailers are exactly the segment most likely to start using AI procurement assistants — rather than defaulting to one position by inertia.
+- The EU's Digital Fairness Act is worth a heads-up to Booker's legal and compliance teams now, even on its long legislative runway: its dark-pattern ban, drip-pricing restrictions and AI-shopping-agent purchase-consent requirement all land squarely on marketplace checkout and pricing-display design. The UK is not bound by an EU directive, but the CMA's own existing consumer-law enforcement on dark patterns and subscription traps means a comparable standard is already live domestically — worth checking Booker Marketplace's own checkout flow and any AI-agent ordering path against both now, rather than waiting for either regime to bite.
 
-- Amazon Business's Prime Business Rewards is the most directly transferable idea this week: a simple points-back loyalty layer, stacked with bonus triggers tied to recurring-order and procurement-policy features, aimed at the same owner-operator small-business buyer segment Booker Marketplace serves. Worth asking whether a comparable loyalty or stacked-offer mechanic could help retain Booker's own smaller independent buyers against exactly this kind of Amazon Business push.
-
-- The DoorDash–Instacart deal's drifting, still-unconfirmed antitrust review (DOJ or FTC, nobody will yet say) is a reminder that marketplace-on-marketplace consolidation keeps drawing sustained regulatory attention even well after a deal is announced — relevant background as commission-model platforms of all sizes continue to consolidate.
+- The Qoo10 breach and the ACE/eBay litigation are both worth banking as a governance lesson this digest keeps returning to: data-breach and executive-conduct risk doesn't retire when an incident is resolved or an acquisition closes — both resurfaced years later. Worth treating Booker's own supplier- and buyer-data safeguards, and any legacy conduct exposure, as a standing watch item rather than a one-time compliance exercise.
