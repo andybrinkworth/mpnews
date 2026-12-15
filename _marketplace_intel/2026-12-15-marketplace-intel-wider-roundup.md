@@ -1,22 +1,14 @@
 ---
 title: "Marketplace Intel — Wider roundup"
 date: 2026-12-15
-tags: ["mirakl", "amazon", "commission-model", "marketplace", "ai"]
+tags: ["amazon", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- TikTok Shop: Seller Center navigation overhaul (7 Sept) plus new order-packaging and shipping/fulfilment policies (published 3 Sept); Sephora confirmed exclusive product drops on TikTok Shop (4 Sept) — more evidence mainstream/premium brands are normalising social commerce.
+- GameStop listed its entire “Game Informer Vault” — more than 14,000 items built up over roughly 30 years — as a single no-reserve lot on eBay from 2 December, with bidding reportedly reaching a displayed $100m before eBay intervened to stop bids going higher; GameStop objected to the intervention, and neither company has confirmed a completed sale. The listing was relisted around 7 December, again reached $100m in bids within about an hour, then stalled, and was removed by eBay on 9 December. Beyond the novelty, it’s a live example of a marketplace overriding its own auction mechanics on a seller’s listing without (so far) a public explanation — the kind of platform-versus-seller control question worth watching for what eBay eventually says, if anything, about why it intervened.
 
-- Amazon: Price History extended from 90 days to a full year, so shoppers can see genuine discount patterns; Alexa for Shopping gained an "Update Me When" proactive-alert feature (1–4 Sept), part of Amazon's push into always-on agentic shopping. Amazon Accelerate (its annual seller conference) runs 22–24 Sept in Seattle — expect further seller-tool and fee announcements then.
+- The FTC’s monopolisation case against Amazon moved a step further without resolving the sealing question flagged in the last digest: following a 4 December “Economics Day” hearing (three economists for each side lectured Judge Chun, with no cross-examination and nothing usable at trial), the judge has ordered both sides to submit trial-length estimates by 11 January 2027, ahead of the scheduled 29 March 2027 bench trial. Amazon’s motion to seal spoliation-related materials was listed for consideration on 11 December, but no ruling has been published; replies on the underlying summary-judgment and expert motions are still due 23 December.
 
-- eBay (UK): Global Shipping Programme fully replaced by "International Shipping"; Fitment Plus Auto rolling out for vehicle-fitment listings, with third-party MyFitment API access closing 30 Sept.
+- Nothing else of note surfaced in the DoorDash–Instacart antitrust review, the EU’s Digital Fairness Act, France’s fast-fashion levy, or Texas’s Rule 3.330 reversal (effective since 7 December) — those all remain as previously recorded. A handful of smaller eBay and Poshmark items surfaced this week — eBay’s Orange Connex pickup/drop-off network has moved to a new provider (Harbo Gate), its co-branded Mastercard is relaunching with Bread Financial, and it’s reportedly planning a 26,000 sq ft Qoo10 flagship store in Tokyo for June 2027; Poshmark is said to be selling its own luxury inventory alongside sellers’ and adding USPS SCAN forms for US sellers, with an AI-powered bulk listing tool flagged for 2027 — none individually significant enough for the Top 3, but logged here for completeness.
 
-- Shopify: WebMCP support is now live on all Liquid storefronts (and the Hydrogen preview), letting AI agents search catalogues, manage carts and check out directly against a merchant's site without scraping — a serious infrastructure move toward "agent-callable" commerce, developed jointly with Google and Microsoft.
-
-- Faire: continuing to broaden its marketplace beyond resale-only buyers, now serving hotels, offices and other non-retail business buyers (piloted with \~5,000 buyers before wider rollout) — a notable buyer-side expansion for a commission marketplace.
-
-- Kohl's reported digital sales growth aided by AI shopping tools even as overall Q2 sales declined — an early proof point that AI-assisted discovery/conversion can offset broader softness.
-
-- Mirakl: recent commentary from its chief customer officer (via Retail Week) reframes marketplaces as "a tool, not a strategy" — a useful challenge for any team mid-build.
-
-- Macro: eMarketer's 2026 holiday forecast projects a comparatively soft season — roughly 2.6% overall retail growth and 6.6% ecommerce growth — the second consecutive year holiday growth has trailed the annual average, as shoppers spread spending out.
+- Genuinely new, dated UK wholesale/B2B marketplace competitor news was thin again this window — nothing dated from Bestway, Nisa, Musgrave, Costco UK or Amazon Business UK turned up beyond Bestway’s ongoing, non-marketplace search for a Costcutter supply partner, so this stays short by design rather than padded.
