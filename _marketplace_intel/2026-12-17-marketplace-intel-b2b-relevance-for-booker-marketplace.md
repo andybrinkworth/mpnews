@@ -1,16 +1,14 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-17
-tags: ["amazon", "commission-model", "marketplace", "b2b", "ai"]
+tags: ["amazon", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-* Amazon Business's reconciliation/line-item upgrade is worth a direct look — invoice and finance-reconciliation friction is a classic reason B2B buyers resist marketplace consolidation, and it's a fair benchmark for Booker Marketplace's own buyer experience.
+- Amazon’s AI-toy crackdown is the one to actually think through, not just log: it’s a clear case of a marketplace being expected to police a safety risk embedded in a third-party product, not just the transaction around it. Worth asking whether Booker Marketplace has (or needs) an equivalent pre-listing check for any product category where the risk is to the end user’s safety rather than just their satisfaction.
 
-* Faire's move into non-retail/business-use buyers is a useful analogue: it shows a commission marketplace can grow GMV by relaxing buyer-eligibility rules rather than only adding SKUs or sellers — worth asking whether there are adjacent non-traditional buyer segments not yet served.
+- Whatnot’s expanded debt-recovery powers and arbitration rewrite are a reminder that this digest keeps returning to the same governance lesson from a new angle each time: however a marketplace changes the terms suppliers and buyers are bound by, doing it plainly and predictably protects trust more than doing it quietly protects margin.
 
-* Shopify's WebMCP and Amazon/Instacart's agentic assistants all point the same direction: AI agents will increasingly search catalogues and place orders on a buyer's behalf. For a B2B marketplace that raises real questions about product-data structure, API/agent-readiness of the catalogue, and how commission/pricing logic should behave when the "buyer" is a bot acting for a wholesaler.
+- eBay absorbing Depop’s leadership into its own UK team, rather than replacing its CEO like-for-like, is worth watching as a model: when a marketplace acquires or wants to bring in a weaker competitor’s base, folding its leadership into existing teams rather than keeping it separately resourced is one way to do it — relevant if Booker Marketplace ever looks to bring a struggling wholesale competitor’s customers onto its own platform.
 
-* The softer 2026 holiday demand forecast is a useful input for Q4 commission revenue planning — growth assumptions built on last year's holiday uplift may be optimistic.
-
-A note on scope: dedicated hard news specific to UK wholesale/grocery marketplaces was thin this week — most current coverage of Bestway, Nisa, Musgrave and Costco UK is operational/supply-deal news rather than marketplace-model news. The closest genuinely relevant items (Amazon Business, Faire) are included above rather than forcing a UK headline that isn't there. Two items — Shopify's WebMCP (launched 5 Aug) and Faire's non-retail expansion (piloted from April) — sit slightly outside the strict 3–4 day window, but they are the most recent substantive developments in those threads and are still being actively covered and rolled out this week.
+- eBay’s unexplained intervention in the GameStop auction — overriding bidding on a live listing without (so far) a public explanation — is a small but useful governance flag: however rare, a marketplace stepping into a live transaction on its own platform is the kind of action worth having a clear, statable rationale for in advance, not after the fact.
