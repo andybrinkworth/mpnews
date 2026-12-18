@@ -11,9 +11,9 @@ Success: No DIY.com-specific news found this week.
 
 Issues: None found.
 
-Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
+Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
 
-### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: Kingfisher announced on 13 October 2026 that Sebastian Gundel, former CEO of German DIY retailer OBI, has been appointed as the group's new Chief Executive. He joins the Board on the same date his appointment takes effect — 1 February 2027 — bringing over two decades of leadership experience in home improvement retail, including his OBI role and an earlier spell as OBI's Chief Customer & Digital Officer. Kingfisher shares rose around 1% on the announcement.
 
@@ -21,11 +21,11 @@ Issues: Current CEO Thierry Garnier, who has led Kingfisher for seven years (and
 
 Links to find out more:
 
-- Kingfisher Appoints New CEO — Kingfisher press release: [https://www.kingfisher.com/media/news/2026/kingfisher-appoints-new-ceo](https://www.kingfisher.com/media/news/2026/kingfisher-appoints-new-ceo)
+  - Kingfisher Appoints New CEO — Kingfisher press release: <https://www.kingfisher.com/media/news/2026/kingfisher-appoints-new-ceo>
 
-- Kingfisher hires Sebastian Gundel as CEO as Garnier departs for Ahold — AJ Bell: [https://www.ajbell.co.uk/news/articles/kingfisher-hires-sebastian-gundel-ceo-garnier-departs-ahold](https://www.ajbell.co.uk/news/articles/kingfisher-hires-sebastian-gundel-ceo-garnier-departs-ahold)
+  - Kingfisher hires Sebastian Gundel as CEO as Garnier departs for Ahold — AJ Bell: <https://www.ajbell.co.uk/news/articles/kingfisher-hires-sebastian-gundel-ceo-garnier-departs-ahold>
 
-- Kingfisher (KGF) RNS announcements — Investegate: [https://www.investegate.co.uk/company/KGF](https://www.investegate.co.uk/company/KGF)
+  - Kingfisher (KGF) RNS announcements — Investegate: <https://www.investegate.co.uk/company/KGF>
 
 ### Next plc
 
@@ -63,7 +63,7 @@ Links to find out more: None this week.
 
 ### Matthew Clark
 
-Success: No news found this week. (Matthew Clark continues to trade as a combined entity with Bibendum since C&C Group merged their on-trade arms in May 2026.)
+Success: No news found this week. (Matthew Clark continues to trade as a combined entity with Bibendum since C\&C Group merged their on-trade arms in May 2026.)
 
 Issues: None found.
 
