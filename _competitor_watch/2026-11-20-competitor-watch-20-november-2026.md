@@ -13,17 +13,17 @@ Success: No DIY.com-specific news found this period.
 
 Issues: None found.
 
-Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
+Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
 
-### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
 
-Success: No new trading news this period. The only filing was a routine Total Voting Rights notice (2 November 2026), part of ordinary regulatory reporting. Kingfisher's Q3 26/27 trading update is scheduled for 24 November 2026 — after this digest's cutoff — so fresh trading detail on B&Q, Screwfix and DIY.com will follow in the next digest.
+Success: No new trading news this period. The only filing was a routine Total Voting Rights notice (2 November 2026), part of ordinary regulatory reporting. Kingfisher's Q3 26/27 trading update is scheduled for 24 November 2026 — after this digest's cutoff — so fresh trading detail on B\&Q, Screwfix and DIY.com will follow in the next digest.
 
 Issues: None found this period.
 
 Links to find out more:
 
-- Kingfisher (KGF) RNS announcements — Investegate: [https://www.investegate.co.uk/company/KGF](https://www.investegate.co.uk/company/KGF)
+  - Kingfisher (KGF) RNS announcements — Investegate: <https://www.investegate.co.uk/company/KGF>
 
 ### Next plc
 
@@ -57,13 +57,13 @@ Issues: Trading conditions tightened as the period progressed, with subdued cons
 
 Links to find out more:
 
-- Bidcorp grows trading profit despite subdued consumer spending — Business Day: [https://www.businessday.co.za/companies/2026-11-10-bidcorp-grows-trading-profit-despite-subdued-consumer-spending/](https://www.businessday.co.za/companies/2026-11-10-bidcorp-grows-trading-profit-despite-subdued-consumer-spending/)
+  - Bidcorp grows trading profit despite subdued consumer spending — Business Day: <https://www.businessday.co.za/companies/2026-11-10-bidcorp-grows-trading-profit-despite-subdued-consumer-spending/>
 
 ### Drinks Wholesalers
 
 ### Matthew Clark
 
-Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C&C Group, as covered in the 06 November digest.)
+Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C\&C Group, as covered in the 06 November digest.)
 
 Issues: None found.
 
@@ -77,7 +77,7 @@ Issues: None found.
 
 Links to find out more:
 
-- Beaujolais Nouveau: Everything You Need to Know About France's Most Anticipated Wine Release — LWC Drinks: [https://www.lwc-drinks.co.uk/beaujolais-nouveau-everything-you-need-to-know-about-frances-most-anticipated-wine-release/](https://www.lwc-drinks.co.uk/beaujolais-nouveau-everything-you-need-to-know-about-frances-most-anticipated-wine-release/)
+  - Beaujolais Nouveau: Everything You Need to Know About France's Most Anticipated Wine Release — LWC Drinks: <https://www.lwc-drinks.co.uk/beaujolais-nouveau-everything-you-need-to-know-about-frances-most-anticipated-wine-release/>
 
 ### Bibendum
 
