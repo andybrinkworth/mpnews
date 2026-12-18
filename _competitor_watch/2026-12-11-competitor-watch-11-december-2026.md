@@ -11,9 +11,9 @@ Success: No DIY.com-specific news found this period.
 
 Issues: None found.
 
-Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
+Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
 
-### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: No new trading news this period beyond the Q3 26/27 trading update (24 November) already covered in previous digests.
 
@@ -53,13 +53,13 @@ Issues: None found.
 
 Links to find out more:
 
-- Bidfood introduces new suite of flexible food concepts, The Menu Edit — Wholesale Manager: [https://wholesalemanager.co.uk/bidfood-introduces-new-suite-of-flexible-food-concepts-the-menu-edit/](https://wholesalemanager.co.uk/bidfood-introduces-new-suite-of-flexible-food-concepts-the-menu-edit/)
+  - Bidfood introduces new suite of flexible food concepts, The Menu Edit — Wholesale Manager: <https://wholesalemanager.co.uk/bidfood-introduces-new-suite-of-flexible-food-concepts-the-menu-edit/>
 
 ### Drinks Wholesalers
 
 ### Matthew Clark
 
-Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C&C Group.)
+Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C\&C Group.)
 
 Issues: None found.
 
