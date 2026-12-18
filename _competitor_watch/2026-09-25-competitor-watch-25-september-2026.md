@@ -11,21 +11,21 @@ Success: No DIY.com-specific news found this week.
 
 Issues: None found.
 
-Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
+Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
 
-### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: Kingfisher published half-year results on 22 September 2026 (H1 to 31 July 2026). Adjusted pre-tax profit rose 9.9% to £404m, beating expectations, and the group raised its full-year profit guidance. Shares rose around 8.6% on the day. Screwfix was the standout — like-for-like sales up 5.6% in H1, gaining market share on trade and e-commerce demand. Castorama France returned to growth in the second quarter after a weak start to the year.
 
-Issues: B&Q like-for-like sales fell 2.9% in H1, broadly in line with a soft DIY market. France overall was weak, with like-for-like sales down 2.3% — Brico Dépôt France fell 4.2%, only partly offset by Castorama France's return to growth.
+Issues: B\&Q like-for-like sales fell 2.9% in H1, broadly in line with a soft DIY market. France overall was weak, with like-for-like sales down 2.3% — Brico Dépôt France fell 4.2%, only partly offset by Castorama France's return to growth.
 
 Links to find out more:
 
-- Kingfisher raises annual profit outlook after strong H1 — RTÉ: [https://www.rte.ie/news/business/2026/0922/1592489-kingfisher-half-year-results/](https://www.rte.ie/news/business/2026/0922/1592489-kingfisher-half-year-results/)
+  - Kingfisher raises annual profit outlook after strong H1 — RTÉ: <https://www.rte.ie/news/business/2026/0922/1592489-kingfisher-half-year-results/>
 
-- Kingfisher ups profit outlook as Screwfix offsets weak B&Q and France — AJ Bell: [https://www.ajbell.co.uk/news/articles/kingfisher-ups-profit-outlook-screwfix-offsets-weak-bq-and-france](https://www.ajbell.co.uk/news/articles/kingfisher-ups-profit-outlook-screwfix-offsets-weak-bq-and-france)
+  - Kingfisher ups profit outlook as Screwfix offsets weak B\&Q and France — AJ Bell: <https://www.ajbell.co.uk/news/articles/kingfisher-ups-profit-outlook-screwfix-offsets-weak-bq-and-france>
 
-- Kingfisher H1 2026/27 slides: profit up 10%, guidance raised on trade — Investing.com: [https://www.investing.com/news/company-news/kingfisher-h1-202627-slides-profit-up-10-guidance-raised-on-trade-93CH-4910201](https://www.investing.com/news/company-news/kingfisher-h1-202627-slides-profit-up-10-guidance-raised-on-trade-93CH-4910201)
+  - Kingfisher H1 2026/27 slides: profit up 10%, guidance raised on trade — Investing.com: <https://www.investing.com/news/company-news/kingfisher-h1-202627-slides-profit-up-10-guidance-raised-on-trade-93CH-4910201>
 
 ### Next plc
 
@@ -59,15 +59,15 @@ Issues: None found.
 
 Links to find out more:
 
-- Bidfood celebrates three years championing food and drink SMEs through its Open Doors Programme — Cash & Carry Management: [https://cashandcarrymanagement.co.uk/bidfood-celebrates-three-years-of-supporting-smes-through-open-doors-programme/](https://cashandcarrymanagement.co.uk/bidfood-celebrates-three-years-of-supporting-smes-through-open-doors-programme/)
+  - Bidfood celebrates three years championing food and drink SMEs through its Open Doors Programme — Cash & Carry Management: <https://cashandcarrymanagement.co.uk/bidfood-celebrates-three-years-of-supporting-smes-through-open-doors-programme/>
 
-- Bidfood celebrates three years championing food and drink SMEs through its Open Doors Programme — CLH News: [https://catererlicensee.com/bidfood-celebrates-three-years-championing-food-and-drink-smes-through-its-open-doors-programme/](https://catererlicensee.com/bidfood-celebrates-three-years-championing-food-and-drink-smes-through-its-open-doors-programme/)
+  - Bidfood celebrates three years championing food and drink SMEs through its Open Doors Programme — CLH News: <https://catererlicensee.com/bidfood-celebrates-three-years-championing-food-and-drink-smes-through-its-open-doors-programme/>
 
 ### Drinks Wholesalers
 
 ### Matthew Clark
 
-Success: No news found this week. (Matthew Clark continues to trade as a combined entity with Bibendum since C&C Group merged their on-trade arms in May 2026.)
+Success: No news found this week. (Matthew Clark continues to trade as a combined entity with Bibendum since C\&C Group merged their on-trade arms in May 2026.)
 
 Issues: None found.
 
@@ -107,9 +107,9 @@ Issues: None found.
 
 Links to find out more:
 
-- Co-op Wholesale celebrates new Nisa store opening in Congleton — Wholesale Manager: [https://wholesalemanager.co.uk/co-op-wholesale-celebrates-new-nisa-store-opening-in-congleton/](https://wholesalemanager.co.uk/co-op-wholesale-celebrates-new-nisa-store-opening-in-congleton/)
+  - Co-op Wholesale celebrates new Nisa store opening in Congleton — Wholesale Manager: <https://wholesalemanager.co.uk/co-op-wholesale-celebrates-new-nisa-store-opening-in-congleton/>
 
-- Co-op Wholesale celebrates new Nisa store opening in Bassingbourn — C-Talk: [https://c-talk.co.uk/new-nisa-store-bassingbourn](https://c-talk.co.uk/new-nisa-store-bassingbourn)
+  - Co-op Wholesale celebrates new Nisa store opening in Bassingbourn — C-Talk: <https://c-talk.co.uk/new-nisa-store-bassingbourn>
 
 ### Costco UK
 
