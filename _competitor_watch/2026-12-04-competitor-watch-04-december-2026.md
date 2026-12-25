@@ -11,13 +11,13 @@ Success: No DIY.com-specific news found this period.
 
 Issues: None found.
 
-Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
+Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
 
-### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: No new trading news this period beyond the Q3 26/27 trading update (24 November) already covered in the 27 November digest.
 
-Issues: A GlobalData commentary piece argued the profit-guidance hike "masks a group running on one engine," since Screwfix is doing most of the work while B\&Q and Brico Dépôt both posted like-for-like declines — but it's dated 24 November, just before this period's window, so it isn't counted as new here; flagging only because it sharpens the risk already noted last week.
+Issues: A GlobalData commentary piece argued the profit-guidance hike "masks a group running on one engine," since Screwfix is doing most of the work while B&Q and Brico Dépôt both posted like-for-like declines — but it's dated 24 November, just before this period's window, so it isn't counted as new here; flagging only because it sharpens the risk already noted last week.
 
 Links to find out more: None this period.
 
@@ -57,7 +57,7 @@ Links to find out more: None this period.
 
 ### Matthew Clark
 
-Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C\&C Group. MCB's 2027 wine-trends piece was published 24 November, just before this period's window, so it isn't reported as new here.)
+Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C&C Group. MCB's 2027 wine-trends piece was published 24 November, just before this period's window, so it isn't reported as new here.)
 
 Issues: None found.
 
