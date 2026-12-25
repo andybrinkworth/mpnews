@@ -11,9 +11,9 @@ Success: No DIY.com-specific news found this week.
 
 Issues: None found.
 
-Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
+Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
 
-### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: No new trading news this week. The only filings were a routine Transaction in Own Shares notice and an Admission to Trading notice, both dated 27 October 2026, part of the ongoing share buyback programme — no trading implications.
 
@@ -21,7 +21,7 @@ Issues: None found this week.
 
 Links to find out more:
 
-  - Kingfisher (KGF) RNS announcements — Investegate: <https://www.investegate.co.uk/company/KGF>
+- Kingfisher (KGF) RNS announcements — Investegate: [https://www.investegate.co.uk/company/KGF](https://www.investegate.co.uk/company/KGF)
 
 ### Next plc
 
@@ -31,7 +31,7 @@ Issues: None found this week.
 
 Links to find out more:
 
-  - Next plc (NXT) RNS announcements — Investegate: <https://www.investegate.co.uk/company/NXT>
+- Next plc (NXT) RNS announcements — Investegate: [https://www.investegate.co.uk/company/NXT](https://www.investegate.co.uk/company/NXT)
 
 ### BunzlOne
 
@@ -61,17 +61,17 @@ Links to find out more: None this week.
 
 ### Matthew Clark
 
-Success: Parent company C\&C Group published interim results for the six months to 31 August 2026 on 28 October 2026, confirming that the integration of Matthew Clark and Bibendum into a single structure — Matthew Clark Bibendum (MCB) — is now complete. C\&C also confirmed it has completed its acquisition of Asahi UK's wholesale operations (Nectar Imports and Asahi UK's direct distribution business, first announced 11 September 2026) into MCB, alongside a long-term UK partnership for Asahi brands; C\&C expects this to make a small positive contribution to MCB's FY27 performance. Group trading was described as "in line with expectations," with branded revenue (Tennent's, Bulmers etc.) up around 2–3%, helped by good weather and World Cup-related marketing. C\&C is restructuring around two units going forward: C\&C Brands and MCB.
+Success: Parent company C&C Group published interim results for the six months to 31 August 2026 on 28 October 2026, confirming that the integration of Matthew Clark and Bibendum into a single structure — Matthew Clark Bibendum (MCB) — is now complete. C&C also confirmed it has completed its acquisition of Asahi UK's wholesale operations (Nectar Imports and Asahi UK's direct distribution business, first announced 11 September 2026) into MCB, alongside a long-term UK partnership for Asahi brands; C&C expects this to make a small positive contribution to MCB's FY27 performance. Group trading was described as "in line with expectations," with branded revenue (Tennent's, Bulmers etc.) up around 2–3%, helped by good weather and World Cup-related marketing. C&C is restructuring around two units going forward: C&C Brands and MCB.
 
-Issues: Distribution revenue — the segment MCB sits within — fell around 4% at constant exchange rates, which C\&C attributes to exiting lower-margin customers and ongoing market decline. C\&C describes the trading environment as volatile and says the still-to-come Christmas trading period will be important to the full year outcome.
+Issues: Distribution revenue — the segment MCB sits within — fell around 4% at constant exchange rates, which C&C attributes to exiting lower-margin customers and ongoing market decline. C&C describes the trading environment as volatile and says the still-to-come Christmas trading period will be important to the full year outcome.
 
 Links to find out more:
 
-  - C\&C Group announces restructure after mixed H1 results — Grocery Gazette: <https://www.grocerygazette.co.uk/2026/10/28/cc-group-announces-restructure-after-mixed-h1-results/>
+- C&C Group announces restructure after mixed H1 results — Grocery Gazette: [https://www.grocerygazette.co.uk/2026/10/28/cc-group-announces-restructure-after-mixed-h1-results/](https://www.grocerygazette.co.uk/2026/10/28/cc-group-announces-restructure-after-mixed-h1-results/)
 
-  - C\&C completes Matthew Clark and Bibendum integration into MCB — Vinetur: <https://www.vinetur.com/en/20261028109920/cc-completes-matthew-clark-and-bibendum-integration-into-mcb.html>
+- C&C completes Matthew Clark and Bibendum integration into MCB — Vinetur: [https://www.vinetur.com/en/20261028109920/cc-completes-matthew-clark-and-bibendum-integration-into-mcb.html](https://www.vinetur.com/en/20261028109920/cc-completes-matthew-clark-and-bibendum-integration-into-mcb.html)
 
-  - Acquisition and Trading Update, 11 September 2026 — Investegate: <https://www.investegate.co.uk/announcement/rns/c-c-group-cdi---ccr/acquisition-and-trading-update/9766652>
+- Acquisition and Trading Update, 11 September 2026 — Investegate: [https://www.investegate.co.uk/announcement/rns/c-c-group-cdi---ccr/acquisition-and-trading-update/9766652](https://www.investegate.co.uk/announcement/rns/c-c-group-cdi---ccr/acquisition-and-trading-update/9766652)
 
 ### LWC Drinks
 
@@ -81,13 +81,13 @@ Issues: None found.
 
 Links to find out more:
 
-  - Old J Spiced Rum unveils biggest brand refresh since launch ahead of 15th anniversary — Retail Times: <https://retailtimes.co.uk/old-j-spiced-rum-unveils-biggest-brand-refresh-since-launch-ahead-of-15th-anniversary/>
+- Old J Spiced Rum unveils biggest brand refresh since launch ahead of 15th anniversary — Retail Times: [https://retailtimes.co.uk/old-j-spiced-rum-unveils-biggest-brand-refresh-since-launch-ahead-of-15th-anniversary/](https://retailtimes.co.uk/old-j-spiced-rum-unveils-biggest-brand-refresh-since-launch-ahead-of-15th-anniversary/)
 
-  - Old J Spiced Rum unveils refreshed brand identity ahead of 15th year — LWC Drinks: <https://www.lwc-drinks.co.uk/old-j-spiced-rum-unveils-refreshed-brand-identity-ahead-of-15th-year/>
+- Old J Spiced Rum unveils refreshed brand identity ahead of 15th year — LWC Drinks: [https://www.lwc-drinks.co.uk/old-j-spiced-rum-unveils-refreshed-brand-identity-ahead-of-15th-year/](https://www.lwc-drinks.co.uk/old-j-spiced-rum-unveils-refreshed-brand-identity-ahead-of-15th-year/)
 
 ### Bibendum
 
-Success: See Matthew Clark above — Bibendum's integration with Matthew Clark into MCB (Matthew Clark Bibendum) was confirmed as complete in C\&C Group's 28 October 2026 interim results.
+Success: See Matthew Clark above — Bibendum's integration with Matthew Clark into MCB (Matthew Clark Bibendum) was confirmed as complete in C&C Group's 28 October 2026 interim results.
 
 Issues: None found beyond what's noted under Matthew Clark.
 
