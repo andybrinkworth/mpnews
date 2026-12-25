@@ -11,9 +11,9 @@ Success: No DIY.com-specific news found this period.
 
 Issues: None found.
 
-Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
+Links to find out more: None this period — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
 
-### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: No new trading news this period. The only filing found was a routine Holding(s) in Company notice (15 December 2026) — no trading implications.
 
@@ -29,9 +29,9 @@ Issues: None found within this period. For background: Next disclosed on 23 Nove
 
 Links to find out more:
 
-  - Next issues cyber attack warning after benign data accessed by hackers — The Guardian: <https://www.theguardian.com/business/2026/nov/23/next-issues-cyber-attack-warning-after-benign-data-accessed-by-hackers>
+- Next issues cyber attack warning after benign data accessed by hackers — The Guardian: [https://www.theguardian.com/business/2026/nov/23/next-issues-cyber-attack-warning-after-benign-data-accessed-by-hackers](https://www.theguardian.com/business/2026/nov/23/next-issues-cyber-attack-warning-after-benign-data-accessed-by-hackers)
 
-  - Next says some data accessed in cyber incident affecting online supplier — ITV News: <https://www.itv.com/news/2026-11-23/next-says-some-data-accessed-in-cyber-incident-affecting-online-supplier>
+- Next says some data accessed in cyber incident affecting online supplier — ITV News: [https://www.itv.com/news/2026-11-23/next-says-some-data-accessed-in-cyber-incident-affecting-online-supplier](https://www.itv.com/news/2026-11-23/next-says-some-data-accessed-in-cyber-incident-affecting-online-supplier)
 
 ### BunzlOne
 
@@ -61,7 +61,7 @@ Links to find out more: None this period.
 
 ### Matthew Clark
 
-Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C\&C Group.)
+Success: No news found this period. (Continues to trade as part of Matthew Clark Bibendum (MCB) under C&C Group.)
 
 Issues: None found.
 
@@ -109,9 +109,9 @@ Issues: None found.
 
 Links to find out more:
 
-  - Costco opens its first Gloucestershire warehouse club after major construction project — The Business Desk: <https://www.thebusinessdesk.com/south-west/news/50658-costco-opens-its-first-gloucestershire-warehouse-club-after-major-construction-project>
+- Costco opens its first Gloucestershire warehouse club after major construction project — The Business Desk: [https://www.thebusinessdesk.com/south-west/news/50658-costco-opens-its-first-gloucestershire-warehouse-club-after-major-construction-project](https://www.thebusinessdesk.com/south-west/news/50658-costco-opens-its-first-gloucestershire-warehouse-club-after-major-construction-project)
 
-  - Costco opening 6 new stores in the US and Europe early next year — FOX9: <https://www.fox9.com/news/costco-opening-6-new-stores-us-europe-early-next-year>
+- Costco opening 6 new stores in the US and Europe early next year — FOX9: [https://www.fox9.com/news/costco-opening-6-new-stores-us-europe-early-next-year](https://www.fox9.com/news/costco-opening-6-new-stores-us-europe-early-next-year)
 
 ### JJ Foodservice
 
