@@ -11,9 +11,9 @@ Success: No DIY.com-specific news found this week.
 
 Issues: None found.
 
-Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
+Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
 
-### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: No new trading news this week. Nothing beyond the routine share buyback filings already covered in the 30 October digest.
 
@@ -21,7 +21,7 @@ Issues: None found this week.
 
 Links to find out more:
 
-  - Kingfisher (KGF) RNS announcements — Investegate: <https://www.investegate.co.uk/company/KGF>
+- Kingfisher (KGF) RNS announcements — Investegate: [https://www.investegate.co.uk/company/KGF](https://www.investegate.co.uk/company/KGF)
 
 ### Next plc
 
@@ -31,11 +31,11 @@ Issues: UK trading softened. UK full-price sales growth slowed to 2.0% in the qu
 
 Links to find out more:
 
-  - Next's quarterly sales beat guidance on strong overseas sales — RTÉ: <https://www.rte.ie/news/business/2026/1105/1598050-next-quarterly-results/>
+- Next's quarterly sales beat guidance on strong overseas sales — RTÉ: [https://www.rte.ie/news/business/2026/1105/1598050-next-quarterly-results/](https://www.rte.ie/news/business/2026/1105/1598050-next-quarterly-results/)
 
-  - Next reveals slower demand from UK shoppers but international sales surge — ITV News: <https://www.itv.com/news/2026-11-05/next-reveals-slower-demand-from-uk-shoppers-but-international-sales-surge>
+- Next reveals slower demand from UK shoppers but international sales surge — ITV News: [https://www.itv.com/news/2026-11-05/next-reveals-slower-demand-from-uk-shoppers-but-international-sales-surge](https://www.itv.com/news/2026-11-05/next-reveals-slower-demand-from-uk-shoppers-but-international-sales-surge)
 
-  - Next plc (NXT) RNS announcements — Investegate: <https://www.investegate.co.uk/company/NXT>
+- Next plc (NXT) RNS announcements — Investegate: [https://www.investegate.co.uk/company/NXT](https://www.investegate.co.uk/company/NXT)
 
 ### BunzlOne
 
@@ -65,7 +65,7 @@ Links to find out more: None this week.
 
 ### Matthew Clark
 
-Success: No news found this week. Most recent substantive news remains C\&C Group's interim results and the MCB/Asahi UK integration confirmation, published 28 October 2026 (already covered in the 30 October digest).
+Success: No news found this week. Most recent substantive news remains C&C Group's interim results and the MCB/Asahi UK integration confirmation, published 28 October 2026 (already covered in the 30 October digest).
 
 Issues: None found.
 
@@ -81,7 +81,7 @@ Links to find out more: None this week.
 
 ### Bibendum
 
-Success: No news found this week. (See Matthew Clark above — continues to trade as part of Matthew Clark Bibendum (MCB) under C\&C Group.)
+Success: No news found this week. (See Matthew Clark above — continues to trade as part of Matthew Clark Bibendum (MCB) under C&C Group.)
 
 Issues: None found.
 
