@@ -11,9 +11,9 @@ Success: No DIY.com-specific news found this week.
 
 Issues: None found.
 
-Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B\&Q/DIY.com.
+Links to find out more: None this week — see Kingfisher Group below, which covers group-level announcements affecting B&Q/DIY.com.
 
-### Kingfisher Group (B\&Q, Screwfix, Castorama, Brico Dépôt)
+### Kingfisher Group (B&Q, Screwfix, Castorama, Brico Dépôt)
 
 Success: No new trading news this week — nothing beyond the half-year results covered in the 25 September digest. Only routine regulatory filings have followed: a third tranche of the share repurchase programme (22 September), a Director/PDMR shareholding notification (28 September), a transaction in own shares and a further Director/PDMR shareholding notification (29 September), and a Total Voting Rights notice (1 October). None carry trading implications.
 
@@ -21,7 +21,7 @@ Issues: None found this week.
 
 Links to find out more:
 
-  - Kingfisher (KGF) RNS announcements — Investegate: <https://www.investegate.co.uk/company/KGF>
+- Kingfisher (KGF) RNS announcements — Investegate: [https://www.investegate.co.uk/company/KGF](https://www.investegate.co.uk/company/KGF)
 
 ### Next plc
 
@@ -31,7 +31,7 @@ Issues: None found this week.
 
 Links to find out more:
 
-  - Next plc (NXT) RNS announcements — Investegate: <https://www.investegate.co.uk/company/NXT>
+- Next plc (NXT) RNS announcements — Investegate: [https://www.investegate.co.uk/company/NXT](https://www.investegate.co.uk/company/NXT)
 
 ### BunzlOne
 
@@ -57,13 +57,13 @@ Issues: None found.
 
 Links to find out more:
 
-  - Bidfood reveals food trends for 2027 — Better Wholesaling: <https://www.betterwholesaling.com/bidfood-reveals-food-trends-for-2027/>
+- Bidfood reveals food trends for 2027 — Better Wholesaling: [https://www.betterwholesaling.com/bidfood-reveals-food-trends-for-2027/](https://www.betterwholesaling.com/bidfood-reveals-food-trends-for-2027/)
 
 ### Drinks Wholesalers
 
 ### Matthew Clark
 
-Success: No news found this week. (Matthew Clark continues to trade as a combined entity with Bibendum since C\&C Group merged their on-trade arms in May 2026.)
+Success: No news found this week. (Matthew Clark continues to trade as a combined entity with Bibendum since C&C Group merged their on-trade arms in May 2026.)
 
 Issues: None found.
 
@@ -103,9 +103,9 @@ Issues: The Wholesale & Franchise division's underlying operating loss widened t
 
 Links to find out more:
 
-  - Co-op Wholesale revenue flat as 164 new stores open — SLR: <https://www.slrmag.co.uk/co-op-wholesale-revenue-flat-as-164-new-stores-open/>
+- Co-op Wholesale revenue flat as 164 new stores open — SLR: [https://www.slrmag.co.uk/co-op-wholesale-revenue-flat-as-164-new-stores-open/](https://www.slrmag.co.uk/co-op-wholesale-revenue-flat-as-164-new-stores-open/)
 
-  - Co-op reports increased losses and flat wholesale / franchise but forecasts H2 growth — Talking Retail: <https://www.talkingretail.com/featured/co-op-reports-increased-losses-and-flat-wholesale-franchise-but-forecasts-h2-growth-23-09-2026/>
+- Co-op reports increased losses and flat wholesale / franchise but forecasts H2 growth — Talking Retail: [https://www.talkingretail.com/featured/co-op-reports-increased-losses-and-flat-wholesale-franchise-but-forecasts-h2-growth-23-09-2026/](https://www.talkingretail.com/featured/co-op-reports-increased-losses-and-flat-wholesale-franchise-but-forecasts-h2-growth-23-09-2026/)
 
 ### Costco UK
 
@@ -115,7 +115,7 @@ Issues: None found.
 
 Links to find out more:
 
-  - Costco UK members gain a new way to pay with Affirm — Affirm Holdings press release: <https://investors.affirm.com/news-releases/news-release-details/costco-uk-members-gain-new-way-pay-affirm>
+- Costco UK members gain a new way to pay with Affirm — Affirm Holdings press release: [https://investors.affirm.com/news-releases/news-release-details/costco-uk-members-gain-new-way-pay-affirm](https://investors.affirm.com/news-releases/news-release-details/costco-uk-members-gain-new-way-pay-affirm)
 
 ### JJ Foodservice
 
