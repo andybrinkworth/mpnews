@@ -1,14 +1,14 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-26
-tags: ["marketplace", "b2b", "ai", "personalisation"]
+tags: ["amazon", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- NYC's surveillance-pricing ban is the one to actually think through, not just log: an outright ban on using personal data to vary price by individual shopper, rather than just a disclosure requirement, is a sharper regulatory instrument than this digest has tracked before, and worth bearing in mind for any current or future Booker Marketplace personalisation or pricing work — the safer design is pricing that varies by segment, promotion or volume rather than by what's known about an individual buyer.
+- Amazon's AI-toy crackdown is the one to actually think through, not just log: it's a clear case of a marketplace being expected to police a safety risk embedded in a third-party product, not just the transaction around it. Worth asking whether Booker Marketplace has (or needs) an equivalent pre-listing check for any product category where the risk is to the end user's safety rather than just their satisfaction.
 
-- Etsy's AI-training terms taking effect without a clear opt-out, despite a public clarification, is the latest instalment of a lesson this digest keeps banking: a partial, after-the-fact fix doesn't settle a governance question sellers raised in good faith. Worth continuing to treat Booker's own supplier/buyer AI-data policy as something to get right before publishing, with a genuine opt-out where one is promised, not just a reassuring sentence.
+- Whatnot's expanded debt-recovery powers and arbitration rewrite are a reminder that this digest keeps returning to the same governance lesson from a new angle each time: however a marketplace changes the terms suppliers and buyers are bound by, doing it plainly and predictably protects trust more than doing it quietly protects margin.
 
-- TikTok Shop's South Korea confirmation reinforces the "exportable playbook" pattern flagged on 11 December: a creator and shopper base built through the core app gives each new TikTok Shop market a head start most marketplaces can't replicate from a standing start — worth keeping in mind as a benchmark for how quickly a platform can move from announcement to live market when it already has that base in place.
+- eBay absorbing Depop's leadership into its own UK team, rather than replacing its CEO like-for-like, is worth watching as a model: when a marketplace acquires or wants to bring in a weaker competitor's base, folding its leadership into existing teams rather than keeping it separately resourced is one way to do it — relevant if Booker Marketplace ever looks to bring a struggling wholesale competitor's customers onto its own platform.
 
-- The Netherlands' extension of product-liability rules to software and AI, with exposure potentially reaching fulfilment providers for non-EU goods, is a reminder that marketplace-adjacent liability keeps broadening in scope and geography — worth another look at where Booker Marketplace's own liability exposure sits for any supplier product with a software or AI component, however remote that currently is from Booker's core wholesale catalogue.
+- eBay's unexplained intervention in the GameStop auction — overriding bidding on a live listing without (so far) a public explanation — is a small but useful governance flag: however rare, a marketplace stepping into a live transaction on its own platform is the kind of action worth having a clear, statable rationale for in advance, not after the fact.
