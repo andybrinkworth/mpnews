@@ -1,14 +1,12 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2026-12-29
-tags: ["amazon", "marketplace", "b2b", "ai"]
+tags: ["mirakl", "commission-model", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- TikTok Shop's Canada/Australia expansion, and the UK SMB Live-shopping data published alongside it, is worth noting less for direct competitive threat and more as a model: launching into markets with an existing user and SMB base already in place, rather than building demand from scratch, is a faster growth pattern than most marketplaces can copy — worth weighing against how Booker Marketplace plans any future expansion of its own supplier or buyer base.
+- The CarParts.com/Mirakl episode above is the most directly relevant story in this entry: it's a real-world instance of an existing marketplace partner using its leverage to veto a seller's own commission-marketplace launch, on the same underlying technology Booker Marketplace runs on. Worth a periodic gut-check on whether any of Booker's own major channel partnerships (wholesale, retail, or platform) could pose an equivalent conflict-of-interest objection as Marketplace scales, and how that risk is being managed contractually rather than discovered after launch.
 
-- Shein's Q3 numbers are the one to actually bank, not just log: a 27.6% European revenue decline is now a real, disclosed consequence of the EU's import-duty policy change, not a forecast — useful evidence for how material a jurisdiction's customs/duty treatment can be to a cross-border marketplace's economics, worth keeping in mind however remote this currently is from Booker's own largely domestic supplier base.
+- Vinted Go's new exclusivity clause for fulfilment partners is a second data point (after eBay's mandatory Depop drop-off, tracked in earlier entries) that marketplaces reach for fulfilment-network exclusivity once they have scale — a lever worth keeping in mind for how Booker Marketplace's own delivery/logistics partnerships are structured as volume grows.
 
-- The Amazon/Meta Muse talks are worth continuing to track rather than treating as resolved either way: if they do land on a governed, paid arrangement rather than either blocking Muse outright or building Amazon's own alternative, it would be a third model for agentic-commerce access (alongside Walmart's consent-based Agent Gateway and Amazon's current block), and a useful reference point whenever Booker Marketplace has to decide how a buyer's own AI procurement agent should be allowed to interact with its platform.
-
-- The UK's accelerated but still-distant (October 2028) de-minimis closure, and the harder £5.3bn import figure behind it, is domestic context worth having to hand rather than acting on: it confirms the UK is following the US and EU in closing the low-value import loophole, just on a longer fuse, and is a useful data point if Booker Marketplace's own supplier base or buyers are ever affected by cross-border low-value goods competition.
+- Commerce Inc's take-private buyout is a reminder that the commerce-platform layer itself is consolidating under cost pressure; not directly actionable for Booker Marketplace, but worth noting as context for the wider software landscape the marketplace sits in.
