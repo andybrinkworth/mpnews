@@ -1,22 +1,14 @@
 ---
 title: "Marketplace Intel — Wider roundup"
 date: 2027-01-02
-tags: ["mirakl", "amazon", "commission-model", "marketplace", "ai"]
+tags: ["amazon", "marketplace", "b2b", "funding", "ai"]
 link: ""
 ---
 
-- TikTok Shop: Seller Center navigation overhaul (7 Sept) plus new order-packaging and shipping/fulfilment policies (published 3 Sept); Sephora confirmed exclusive product drops on TikTok Shop (4 Sept) — more evidence mainstream/premium brands are normalising social commerce.
+- **UniUni, the last-mile carrier whose mid-December US shutdown this digest has tracked, was formally placed into court-ordered receivership by the Supreme Court of British Columbia, with FTI Consulting Canada appointed receiver (order dated 18 December, reported in detail 22 December).** Lender Royal Bank of Canada's petition said UniUni missed an 9 October loan repayment and "has no liquidity absent further advances," with debts of roughly $28.2m plus nearly C$4m. This is a separate proceeding from the Ontario court injunction blocking a UniUni–GOFO tie-up pending its 11 January hearing, noted in earlier entries; more than 1,000 packages were still sitting in UniUni's network at one affected 3PL alone, with GOFO helping recover some of them. Why it matters: confirms, as a formal receivership rather than a funding dispute, that the carrier behind this digest's live case study in marketplace fulfilment fragility has effectively ceased trading.
 
-- Amazon: Price History extended from 90 days to a full year, so shoppers can see genuine discount patterns; Alexa for Shopping gained an "Update Me When" proactive-alert feature (1–4 Sept), part of Amazon's push into always-on agentic shopping. Amazon Accelerate (its annual seller conference) runs 22–24 Sept in Seattle — expect further seller-tool and fee announcements then.
+- **eBay UK is winding down "AI Activate," its OpenAI-backed free ChatGPT training scheme for sellers, putting roughly a year of sellers' accumulated ChatGPT work and histories at risk (23 December, missed by the last entry).** eBay's own suggested workaround — asking ChatGPT to summarise the work into a Word document before access ends — drew criticism from sellers. Why it matters: a cautionary footnote to the "marketplace platform runs AI tooling for its sellers" trend this digest has tracked all year — the tooling's value to sellers is only as durable as the platform's commitment to keep funding it.
 
-- eBay (UK): Global Shipping Programme fully replaced by "International Shipping"; Fitment Plus Auto rolling out for vehicle-fitment listings, with third-party MyFitment API access closing 30 Sept.
+- No new dated developments surfaced in the 26–29 December window in the FTC v Amazon monopolisation case, Amazon's separate ad-auction-pricing suit, the DoorDash/Instacart DOJ second-request review, the EU's Digital Fairness Act, France's fast-fashion levy, the Springer v eBay tariff-refund class action, or Germany's binding DSA remedy for eBay — those all remain as previously recorded.
 
-- Shopify: WebMCP support is now live on all Liquid storefronts (and the Hydrogen preview), letting AI agents search catalogues, manage carts and check out directly against a merchant's site without scraping — a serious infrastructure move toward "agent-callable" commerce, developed jointly with Google and Microsoft.
-
-- Faire: continuing to broaden its marketplace beyond resale-only buyers, now serving hotels, offices and other non-retail business buyers (piloted with ~5,000 buyers before wider rollout) — a notable buyer-side expansion for a commission marketplace.
-
-- Kohl's reported digital sales growth aided by AI shopping tools even as overall Q2 sales declined — an early proof point that AI-assisted discovery/conversion can offset broader softness.
-
-- Mirakl: recent commentary from its chief customer officer (via Retail Week) reframes marketplaces as "a tool, not a strategy" — a useful challenge for any team mid-build.
-
-- Macro: eMarketer's 2026 holiday forecast projects a comparatively soft season — roughly 2.6% overall retail growth and 6.6% ecommerce growth — the second consecutive year holiday growth has trailed the annual average, as shoppers spread spending out.
+- Genuinely new, dated UK wholesale/B2B marketplace competitor news was thin again this window — nothing dated from Bestway, Nisa, Musgrave, Costco UK or Amazon Business UK turned up in the 26–29 December window.
