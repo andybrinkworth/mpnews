@@ -1,16 +1,12 @@
 ---
 title: "Marketplace Intel — B2B relevance for Booker Marketplace"
 date: 2027-01-02
-tags: ["amazon", "commission-model", "marketplace", "b2b", "ai"]
+tags: ["mirakl", "commission-model", "marketplace", "b2b", "ai"]
 link: ""
 ---
 
-- Amazon Business's reconciliation/line-item upgrade is worth a direct look — invoice and finance-reconciliation friction is a classic reason B2B buyers resist marketplace consolidation, and it's a fair benchmark for Booker Marketplace's own buyer experience.
+- The CarParts.com/Mirakl episode above is the most directly relevant story in this entry: it's a real-world instance of an existing marketplace partner using its leverage to veto a seller's own commission-marketplace launch, on the same underlying technology Booker Marketplace runs on. Worth a periodic gut-check on whether any of Booker's own major channel partnerships (wholesale, retail, or platform) could pose an equivalent conflict-of-interest objection as Marketplace scales, and how that risk is being managed contractually rather than discovered after launch.
 
-- Faire's move into non-retail/business-use buyers is a useful analogue: it shows a commission marketplace can grow GMV by relaxing buyer-eligibility rules rather than only adding SKUs or sellers — worth asking whether there are adjacent non-traditional buyer segments not yet served.
+- Vinted Go's new exclusivity clause for fulfilment partners is a second data point (after eBay's mandatory Depop drop-off, tracked in earlier entries) that marketplaces reach for fulfilment-network exclusivity once they have scale — a lever worth keeping in mind for how Booker Marketplace's own delivery/logistics partnerships are structured as volume grows.
 
-- Shopify's WebMCP and Amazon/Instacart's agentic assistants all point the same direction: AI agents will increasingly search catalogues and place orders on a buyer's behalf. For a B2B marketplace that raises real questions about product-data structure, API/agent-readiness of the catalogue, and how commission/pricing logic should behave when the "buyer" is a bot acting for a wholesaler.
-
-- The softer 2026 holiday demand forecast is a useful input for Q4 commission revenue planning — growth assumptions built on last year's holiday uplift may be optimistic.
-
-A note on scope: dedicated hard news specific to UK wholesale/grocery marketplaces was thin this week — most current coverage of Bestway, Nisa, Musgrave and Costco UK is operational/supply-deal news rather than marketplace-model news. The closest genuinely relevant items (Amazon Business, Faire) are included above rather than forcing a UK headline that isn't there. Two items — Shopify's WebMCP (launched 5 Aug) and Faire's non-retail expansion (piloted from April) — sit slightly outside the strict 3–4 day window, but they are the most recent substantive developments in those threads and are still being actively covered and rolled out this week.
+- Commerce Inc's take-private buyout is a reminder that the commerce-platform layer itself is consolidating under cost pressure; not directly actionable for Booker Marketplace, but worth noting as context for the wider software landscape the marketplace sits in.
